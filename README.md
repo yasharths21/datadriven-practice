@@ -8,7 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yasharths21), committed he
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
-| [Provider Cost Change H1](./practice/sql/provider-cost-change-h1) | SQL | Medium | 2026-10-15 |
+| [A Cloud for All Seasons](./practice/sql/a-cloud-for-all-seasons) | SQL | Medium | 2026-10-15 |
 
 <!-- datadriven:index:end -->
 
